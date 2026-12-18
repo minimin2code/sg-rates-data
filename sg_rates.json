@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:36:13.559060+00:00",
+  "updated_at": "2026-12-18T06:58:04.217164+00:00",
   "series": {
     "sora": [
       {
@@ -12890,6 +12890,11 @@
       {
         "date": "2026-12-16",
         "value": 1.8321,
+        "source": "mas_api"
+      },
+      {
+        "date": "2026-12-17",
+        "value": 1.6666,
         "source": "mas_api"
       }
     ],
@@ -25893,6 +25898,11 @@
         "date": "2026-12-16",
         "value": 2.03,
         "source": "mas_page_scrape"
+      },
+      {
+        "date": "2026-12-17",
+        "value": 2.03,
+        "source": "mas_page_scrape"
       }
     ],
     "sgs_10y": [
@@ -38893,6 +38903,11 @@
       },
       {
         "date": "2026-12-16",
+        "value": 2.13,
+        "source": "mas_page_scrape"
+      },
+      {
+        "date": "2026-12-17",
         "value": 2.13,
         "source": "mas_page_scrape"
       }
